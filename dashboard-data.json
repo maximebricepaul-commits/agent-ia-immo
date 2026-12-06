@@ -1,11 +1,11 @@
 {
     "client":  "ALEX - vos appels en direct",
-    "generatedAt":  "2026-12-06T21:02:44",
+    "generatedAt":  "2026-12-07T00:02:28",
     "source":  "retell",
     "windows":  {
                     "7":  {
-                              "recus":  9,
-                              "manques":  1,
+                              "recus":  10,
+                              "manques":  2,
                               "rdv":  1,
                               "heures":  0,
                               "ca":  200,
@@ -15,13 +15,13 @@
                               "mult":  "×2",
                               "chart":  {
                                             "labels":  [
-                                                           "29/11",
                                                            "30/11",
                                                            "01/12",
                                                            "02/12",
                                                            "03/12",
                                                            "04/12",
-                                                           "05/12"
+                                                           "05/12",
+                                                           "06/12"
                                                        ],
                                             "app":  [
                                                         0,
@@ -30,7 +30,7 @@
                                                         1,
                                                         7,
                                                         0,
-                                                        1
+                                                        2
                                                     ],
                                             "rdv":  [
                                                         0,
@@ -43,15 +43,15 @@
                                                     ]
                                         },
                               "langues":  {
-                                              "FR":  67,
-                                              "ES":  33,
+                                              "FR":  70,
+                                              "ES":  30,
                                               "CA":  0,
                                               "EN":  0
                                           }
                           },
                     "30":  {
-                               "recus":  9,
-                               "manques":  1,
+                               "recus":  10,
+                               "manques":  2,
                                "rdv":  1,
                                "heures":  0,
                                "ca":  200,
@@ -70,7 +70,7 @@
                                                          0,
                                                          0,
                                                          0,
-                                                         9
+                                                         10
                                                      ],
                                              "rdv":  [
                                                          0,
@@ -80,15 +80,15 @@
                                                      ]
                                          },
                                "langues":  {
-                                               "FR":  67,
-                                               "ES":  33,
+                                               "FR":  70,
+                                               "ES":  30,
                                                "CA":  0,
                                                "EN":  0
                                            }
                            },
                     "90":  {
-                               "recus":  43,
-                               "manques":  2,
+                               "recus":  44,
+                               "manques":  3,
                                "rdv":  4,
                                "heures":  1,
                                "ca":  800,
@@ -105,7 +105,7 @@
                                              "app":  [
                                                          34,
                                                          0,
-                                                         9
+                                                         10
                                                      ],
                                              "rdv":  [
                                                          3,
@@ -122,6 +122,14 @@
                            }
                 },
     "recent":  [
+                   {
+                       "time":  "21:07",
+                       "lang":  "FR",
+                       "demande":  "Demande d\u0027information",
+                       "result":  "Info donnée",
+                       "resultClass":  "info",
+                       "off":  true
+                   },
                    {
                        "time":  "20:29",
                        "lang":  "FR",
@@ -165,14 +173,6 @@
                    {
                        "time":  "11:48",
                        "lang":  "FR",
-                       "demande":  "Demande d\u0027information",
-                       "result":  "Info donnée",
-                       "resultClass":  "info",
-                       "off":  false
-                   },
-                   {
-                       "time":  "11:41",
-                       "lang":  "ES",
                        "demande":  "Demande d\u0027information",
                        "result":  "Info donnée",
                        "resultClass":  "info",
