@@ -44,13 +44,19 @@
   </url>
   <url>
     <loc>https://alexagent.io/blog/</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://alexagent.io/blog/rgpd-assistant-ia-entreprise/</loc>
     <lastmod>2026-11-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://alexagent.io/blog/clients-perdus-demandes-sans-reponse/</loc>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
