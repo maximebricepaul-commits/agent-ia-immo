@@ -1,63 +1,63 @@
 {
     "client":  "ALEX - vos appels en direct",
-    "generatedAt":  "2026-11-03T18:02:36",
+    "generatedAt":  "2026-12-06T20:30:48",
     "source":  "retell",
     "windows":  {
                     "7":  {
-                              "recus":  0,
-                              "manques":  0,
-                              "rdv":  0,
+                              "recus":  9,
+                              "manques":  1,
+                              "rdv":  1,
                               "heures":  0,
-                              "ca":  0,
+                              "ca":  200,
                               "zero":  0,
                               "cost":  "114 €",
-                              "ca_s":  "0 €",
-                              "mult":  "×0",
+                              "ca_s":  "200 €",
+                              "mult":  "×2",
                               "chart":  {
                                             "labels":  [
-                                                           "27/10",
-                                                           "28/10",
-                                                           "29/10",
-                                                           "30/10",
-                                                           "31/10",
-                                                           "01/11",
-                                                           "02/11"
+                                                           "29/11",
+                                                           "30/11",
+                                                           "01/12",
+                                                           "02/12",
+                                                           "03/12",
+                                                           "04/12",
+                                                           "05/12"
                                                        ],
                                             "app":  [
                                                         0,
                                                         0,
                                                         0,
+                                                        1,
+                                                        7,
                                                         0,
-                                                        0,
-                                                        0,
-                                                        0
+                                                        1
                                                     ],
                                             "rdv":  [
                                                         0,
                                                         0,
                                                         0,
                                                         0,
-                                                        0,
+                                                        1,
                                                         0,
                                                         0
                                                     ]
                                         },
                               "langues":  {
-                                              "FR":  0,
-                                              "ES":  0,
+                                              "FR":  67,
+                                              "ES":  33,
                                               "CA":  0,
                                               "EN":  0
                                           }
                           },
                     "30":  {
-                               "recus":  0,
-                               "manques":  0,
-                               "rdv":  0,
+                               "recus":  9,
+                               "manques":  1,
+                               "rdv":  1,
                                "heures":  0,
-                               "ca":  0,
+                               "ca":  200,
                                "zero":  0,
                                "cost":  "490 €",
-                               "ca_s":  "0 €",
+                               "ca_s":  "200 €",
                                "mult":  "×0",
                                "chart":  {
                                              "labels":  [
@@ -70,32 +70,32 @@
                                                          0,
                                                          0,
                                                          0,
-                                                         0
+                                                         9
                                                      ],
                                              "rdv":  [
                                                          0,
                                                          0,
                                                          0,
-                                                         0
+                                                         1
                                                      ]
                                          },
                                "langues":  {
-                                               "FR":  0,
-                                               "ES":  0,
+                                               "FR":  67,
+                                               "ES":  33,
                                                "CA":  0,
                                                "EN":  0
                                            }
                            },
                     "90":  {
-                               "recus":  80,
-                               "manques":  1,
-                               "rdv":  3,
+                               "recus":  43,
+                               "manques":  2,
+                               "rdv":  4,
                                "heures":  1,
-                               "ca":  600,
+                               "ca":  800,
                                "zero":  0,
                                "cost":  "1 470 €",
-                               "ca_s":  "600 €",
-                               "mult":  "×0",
+                               "ca_s":  "800 €",
+                               "mult":  "×1",
                                "chart":  {
                                              "labels":  [
                                                             "Mois 1",
@@ -103,27 +103,35 @@
                                                             "Mois 3"
                                                         ],
                                              "app":  [
-                                                         46,
                                                          34,
-                                                         0
+                                                         0,
+                                                         9
                                                      ],
                                              "rdv":  [
-                                                         0,
                                                          3,
-                                                         0
+                                                         0,
+                                                         1
                                                      ]
                                          },
                                "langues":  {
-                                               "FR":  61,
-                                               "ES":  20,
-                                               "CA":  19,
+                                               "FR":  91,
+                                               "ES":  9,
+                                               "CA":  0,
                                                "EN":  0
                                            }
                            }
                 },
     "recent":  [
                    {
-                       "time":  "17:06",
+                       "time":  "20:29",
+                       "lang":  "FR",
+                       "demande":  "Demande d\u0027information",
+                       "result":  "Info donnée",
+                       "resultClass":  "info",
+                       "off":  true
+                   },
+                   {
+                       "time":  "18:26",
                        "lang":  "FR",
                        "demande":  "Demande d\u0027information",
                        "result":  "Info donnée",
@@ -131,7 +139,31 @@
                        "off":  false
                    },
                    {
-                       "time":  "17:04",
+                       "time":  "18:19",
+                       "lang":  "FR",
+                       "demande":  "Prise de rendez-vous",
+                       "result":  "Rendez-vous pris",
+                       "resultClass":  "rdv",
+                       "off":  false
+                   },
+                   {
+                       "time":  "17:05",
+                       "lang":  "ES",
+                       "demande":  "Demande d\u0027information",
+                       "result":  "Info donnée",
+                       "resultClass":  "info",
+                       "off":  false
+                   },
+                   {
+                       "time":  "17:01",
+                       "lang":  "ES",
+                       "demande":  "Demande d\u0027information",
+                       "result":  "Info donnée",
+                       "resultClass":  "info",
+                       "off":  false
+                   },
+                   {
+                       "time":  "11:48",
                        "lang":  "FR",
                        "demande":  "Demande d\u0027information",
                        "result":  "Info donnée",
@@ -139,40 +171,8 @@
                        "off":  false
                    },
                    {
-                       "time":  "16:55",
-                       "lang":  "FR",
-                       "demande":  "Demande d\u0027information",
-                       "result":  "Info donnée",
-                       "resultClass":  "info",
-                       "off":  false
-                   },
-                   {
-                       "time":  "15:31",
-                       "lang":  "FR",
-                       "demande":  "Demande d\u0027information",
-                       "result":  "Info donnée",
-                       "resultClass":  "info",
-                       "off":  false
-                   },
-                   {
-                       "time":  "15:31",
-                       "lang":  "FR",
-                       "demande":  "Demande d\u0027information",
-                       "result":  "Info donnée",
-                       "resultClass":  "info",
-                       "off":  false
-                   },
-                   {
-                       "time":  "15:20",
-                       "lang":  "FR",
-                       "demande":  "Demande d\u0027information",
-                       "result":  "Info donnée",
-                       "resultClass":  "info",
-                       "off":  false
-                   },
-                   {
-                       "time":  "18:50",
-                       "lang":  "FR",
+                       "time":  "11:41",
+                       "lang":  "ES",
                        "demande":  "Demande d\u0027information",
                        "result":  "Info donnée",
                        "resultClass":  "info",
