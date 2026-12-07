@@ -1,10 +1,10 @@
 {
     "client":  "ALEX - vos appels en direct",
-    "generatedAt":  "2026-12-07T12:02:33",
+    "generatedAt":  "2026-12-07T18:02:59",
     "source":  "retell",
     "windows":  {
                     "7":  {
-                              "recus":  10,
+                              "recus":  13,
                               "manques":  2,
                               "rdv":  1,
                               "heures":  0,
@@ -26,11 +26,11 @@
                                             "app":  [
                                                         0,
                                                         0,
+                                                        1,
+                                                        5,
+                                                        2,
                                                         0,
-                                                        4,
-                                                        4,
-                                                        0,
-                                                        2
+                                                        5
                                                     ],
                                             "rdv":  [
                                                         0,
@@ -43,14 +43,14 @@
                                                     ]
                                         },
                               "langues":  {
-                                              "FR":  70,
-                                              "ES":  30,
+                                              "FR":  77,
+                                              "ES":  23,
                                               "CA":  0,
                                               "EN":  0
                                           }
                           },
                     "30":  {
-                               "recus":  10,
+                               "recus":  13,
                                "manques":  2,
                                "rdv":  1,
                                "heures":  0,
@@ -70,7 +70,7 @@
                                                          0,
                                                          0,
                                                          0,
-                                                         10
+                                                         13
                                                      ],
                                              "rdv":  [
                                                          0,
@@ -80,14 +80,14 @@
                                                      ]
                                          },
                                "langues":  {
-                                               "FR":  70,
-                                               "ES":  30,
+                                               "FR":  77,
+                                               "ES":  23,
                                                "CA":  0,
                                                "EN":  0
                                            }
                            },
                     "90":  {
-                               "recus":  44,
+                               "recus":  47,
                                "manques":  3,
                                "rdv":  4,
                                "heures":  1,
@@ -105,7 +105,7 @@
                                              "app":  [
                                                          34,
                                                          0,
-                                                         10
+                                                         13
                                                      ],
                                              "rdv":  [
                                                          3,
@@ -122,6 +122,30 @@
                            }
                 },
     "recent":  [
+                   {
+                       "time":  "13:49",
+                       "lang":  "FR",
+                       "demande":  "Demande d\u0027information",
+                       "result":  "Info donnée",
+                       "resultClass":  "info",
+                       "off":  false
+                   },
+                   {
+                       "time":  "13:43",
+                       "lang":  "FR",
+                       "demande":  "Demande d\u0027information",
+                       "result":  "Info donnée",
+                       "resultClass":  "info",
+                       "off":  false
+                   },
+                   {
+                       "time":  "13:40",
+                       "lang":  "FR",
+                       "demande":  "Demande d\u0027information",
+                       "result":  "Info donnée",
+                       "resultClass":  "info",
+                       "off":  false
+                   },
                    {
                        "time":  "21:07",
                        "lang":  "FR",
@@ -152,30 +176,6 @@
                        "demande":  "Prise de rendez-vous",
                        "result":  "Rendez-vous pris",
                        "resultClass":  "rdv",
-                       "off":  false
-                   },
-                   {
-                       "time":  "17:05",
-                       "lang":  "ES",
-                       "demande":  "Demande d\u0027information",
-                       "result":  "Info donnée",
-                       "resultClass":  "info",
-                       "off":  false
-                   },
-                   {
-                       "time":  "17:01",
-                       "lang":  "ES",
-                       "demande":  "Demande d\u0027information",
-                       "result":  "Info donnée",
-                       "resultClass":  "info",
-                       "off":  false
-                   },
-                   {
-                       "time":  "11:48",
-                       "lang":  "FR",
-                       "demande":  "Demande d\u0027information",
-                       "result":  "Info donnée",
-                       "resultClass":  "info",
                        "off":  false
                    }
                ]
