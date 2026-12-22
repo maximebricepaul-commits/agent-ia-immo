@@ -1,6 +1,6 @@
 {
     "client":  "ALEX - vos appels en direct",
-    "generatedAt":  "2026-12-22T15:02:28",
+    "generatedAt":  "2026-12-22T18:02:28",
     "source":  "retell",
     "windows":  {
                     "7":  {
@@ -87,10 +87,10 @@
                                            }
                            },
                     "90":  {
-                               "recus":  40,
+                               "recus":  37,
                                "manques":  2,
                                "rdv":  2,
-                               "heures":  1,
+                               "heures":  0,
                                "ca":  400,
                                "zero":  0,
                                "cost":  "1 470 €",
@@ -103,7 +103,7 @@
                                                             "Mois 3"
                                                         ],
                                              "app":  [
-                                                         27,
+                                                         24,
                                                          0,
                                                          13
                                                      ],
