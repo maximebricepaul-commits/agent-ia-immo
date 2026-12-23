@@ -1,6 +1,6 @@
 {
     "client":  "ALEX - vos appels en direct",
-    "generatedAt":  "2026-12-23T21:02:30",
+    "generatedAt":  "2026-12-24T00:02:31",
     "source":  "retell",
     "windows":  {
                     "7":  {
@@ -15,13 +15,13 @@
                               "mult":  "×0",
                               "chart":  {
                                             "labels":  [
-                                                           "16/12",
                                                            "17/12",
                                                            "18/12",
                                                            "19/12",
                                                            "20/12",
                                                            "21/12",
-                                                           "22/12"
+                                                           "22/12",
+                                                           "23/12"
                                                        ],
                                             "app":  [
                                                         0,
