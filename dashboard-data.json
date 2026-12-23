@@ -1,6 +1,6 @@
 {
     "client":  "ALEX - vos appels en direct",
-    "generatedAt":  "2026-12-23T12:02:33",
+    "generatedAt":  "2026-12-23T15:02:34",
     "source":  "retell",
     "windows":  {
                     "7":  {
@@ -87,14 +87,14 @@
                                            }
                            },
                     "90":  {
-                               "recus":  25,
+                               "recus":  22,
                                "manques":  2,
-                               "rdv":  2,
+                               "rdv":  1,
                                "heures":  0,
-                               "ca":  400,
+                               "ca":  200,
                                "zero":  0,
                                "cost":  "1 470 €",
-                               "ca_s":  "400 €",
+                               "ca_s":  "200 €",
                                "mult":  "×0",
                                "chart":  {
                                              "labels":  [
@@ -103,19 +103,19 @@
                                                             "Mois 3"
                                                         ],
                                              "app":  [
-                                                         12,
+                                                         9,
                                                          0,
                                                          13
                                                      ],
                                              "rdv":  [
-                                                         1,
+                                                         0,
                                                          0,
                                                          1
                                                      ]
                                          },
                                "langues":  {
-                                               "FR":  88,
-                                               "ES":  12,
+                                               "FR":  86,
+                                               "ES":  14,
                                                "CA":  0,
                                                "EN":  0
                                            }
