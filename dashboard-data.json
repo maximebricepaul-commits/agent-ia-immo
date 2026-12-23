@@ -1,6 +1,6 @@
 {
     "client":  "ALEX - vos appels en direct",
-    "generatedAt":  "2026-12-23T15:02:34",
+    "generatedAt":  "2026-12-23T18:02:31",
     "source":  "retell",
     "windows":  {
                     "7":  {
@@ -87,7 +87,7 @@
                                            }
                            },
                     "90":  {
-                               "recus":  22,
+                               "recus":  21,
                                "manques":  2,
                                "rdv":  1,
                                "heures":  0,
@@ -103,7 +103,7 @@
                                                             "Mois 3"
                                                         ],
                                              "app":  [
-                                                         9,
+                                                         8,
                                                          0,
                                                          13
                                                      ],
