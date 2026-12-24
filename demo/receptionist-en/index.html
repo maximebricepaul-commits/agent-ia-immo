@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>ALEX - AI receptionist demo (plumbing)</title>
+<meta name="description" content="Talk to an AI receptionist for a plumbing company, right in your browser.">
+<link rel="icon" href="/favicon.ico">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#0b1327;color:#eef2fb;font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:600px;margin:0 auto;padding:40px 20px 120px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:700;margin-bottom:36px}
+.brand img{width:40px;height:40px;border-radius:10px}
+h1{font-size:clamp(28px,6.4vw,40px);line-height:1.15;letter-spacing:-.02em;margin:0 0 14px;text-wrap:balance}
+.lead{color:#b9c4dc;margin:0 0 28px}
+button.call{width:100%;min-height:60px;border:0;border-radius:14px;background:#2f7bff;color:#fff;font:700 18px/1.2 inherit;font-family:inherit;cursor:pointer}
+button.call:hover{background:#1f6af0}
+button.call:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.hint{color:#9fadca;font-size:15px;margin:12px 0 40px}
+h2{font-size:19px;margin:0 0 12px}
+ul{margin:0 0 36px;padding:0;list-style:none}
+li{padding:13px 0;border-top:1px solid #22304f}
+li:last-child{border-bottom:1px solid #22304f}
+.note{color:#9fadca;font-size:15px;margin:0 0 10px}
+a{color:#8db8ff}
+</style>
+</head>
+<body>
+<main>
+  <div class="brand"><img src="/alex-logo-256.png" alt="">ALEX</div>
+  <h1>Call an AI receptionist for a plumbing company</h1>
+  <p class="lead">Play the customer. Alex finds out what's wrong, how urgent it is, and takes your name, address and callback number.</p>
+  <button class="call" id="call" type="button">Talk to Alex</button>
+  <p class="hint" id="hint" role="status">Runs in your browser. Allow the microphone when asked.</p>
+
+  <h2>Things to try</h2>
+  <ul>
+    <li>&ldquo;A pipe burst in my kitchen and there's water everywhere.&rdquo;</li>
+    <li>&ldquo;How much do you charge to replace a water heater?&rdquo;</li>
+    <li>&ldquo;¿Habla español? Se me tapó el baño.&rdquo;</li>
+  </ul>
+
+  <p class="note">Demo Plumbing Co. is a made-up company. In this demo nothing is booked, sent or transferred. Calls stop after 5 minutes and may be recorded, so please use a made-up name and address.</p>
+  <p class="note">Built by Maxime. <a href="mailto:contact@alexagent.io">contact@alexagent.io</a></p>
+</main>
+
+<script id="retell-widget" src="https://dashboard.retellai.com/retell-widget-v2.js" type="module"
+  data-public-key="public_key_64798c9f91c027328233b"
+  data-voice-public-key="public_key_64798c9f91c027328233b"
+  data-voice-agent-id="agent_0a0afdd21253855c4d6ad5dbc1"
+  data-title="Demo Plumbing Co."
+  data-bot-name="Alex"
+  data-theme-color="#0b1327"
+  data-component-color="#2f7bff"
+  data-color="#2f7bff"
+  data-fab-text="Talk to Alex"
+  data-auto-open="false"
+  data-show-ai-popup="false"></script>
+<script>
+function openAlex(){
+  try{var w=window.RetellWidget||window.retellWidget||window.retell;if(w&&typeof w.open==='function'){w.open();return true;}}catch(e){}
+  var all=document.querySelectorAll('body *');
+  for(var i=0;i<all.length;i++){
+    var r=all[i].shadowRoot;if(!r)continue;
+    var b=r.querySelector('button[class*="fab" i]')||r.querySelector('button');
+    if(b){b.click();return true;}
+  }
+  return false;
+}
+document.getElementById('call').addEventListener('click',function(){
+  var h=document.getElementById('hint');
+  if(!openAlex())h.textContent='Still loading. Please try again in a few seconds.';
+});
+</script>
+</body>
+</html>
