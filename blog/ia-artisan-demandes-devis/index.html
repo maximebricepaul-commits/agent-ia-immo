@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Favicons -->
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <meta name="theme-color" content="#080d18">
+
+  <!-- SEO -->
+  <title>IA artisan : gérer devis et demandes depuis le chantier</title>
+  <meta name="description" content="IA, artisan et devis : répondre aux demandes, qualifier un projet et relancer sans quitter le chantier. Ce qu'un assistant fait, et ses limites.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://alexagent.io/blog/ia-artisan-demandes-devis/">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="IA pour artisan : gérer les demandes de devis sans quitter le chantier">
+  <meta property="og:description" content="Les demandes de devis arrivent quand vous avez les mains prises. Comment les qualifier, caler la visite et relancer, tout en gardant la main sur vos prix.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://alexagent.io/blog/ia-artisan-demandes-devis/">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:site_name" content="ALEX">
+  <meta property="og:image" content="https://alexagent.io/og-image.png">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="IA pour artisan : gérer les demandes de devis sans quitter le chantier">
+  <meta name="twitter:image" content="https://alexagent.io/og-image.png">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "IA pour artisan : gérer les demandes de devis sans quitter le chantier",
+    "description": "IA, artisan et devis : répondre aux demandes, qualifier un projet et relancer sans quitter le chantier. Ce qu'un assistant fait, et ses limites.",
+    "datePublished": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "inLanguage": "fr",
+    "author": { "@type": "Person", "name": "Maxime" },
+    "publisher": { "@type": "Organization", "name": "ALEX — Votre Agent IA", "url": "https://alexagent.io/" },
+    "mainEntityOfPage": "https://alexagent.io/blog/ia-artisan-demandes-devis/",
+    "image": "https://alexagent.io/og-image.png"
+  }
+  </script>
+
+  <!-- Google Analytics 4 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XEMBBR76SN"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-XEMBBR76SN', { anonymize_ip: true });
+    window.trackEvent = function(a,c,l,v){ gtag('event',a,{event_category:c,event_label:l,value:v||0}); };
+  </script>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Orbitron:wght@700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/blog/blog.css">
+</head>
+<body>
+
+<nav id="main-nav" role="navigation" aria-label="Navigation principale">
+  <a href="/" class="nav-logo" aria-label="ALEX — Accueil">
+    <img src="/alex-logo.png" alt="" aria-hidden="true">
+    <span>ALEX</span><span class="nav-sub">Votre Agent IA</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="/#secteurs">Secteurs</a></li>
+    <li><a href="/#offres">Offres</a></li>
+    <li><a href="/blog/">Blog</a></li>
+    <li><a href="/immo/">Immobilier</a></li>
+    <li><a href="/nautique/">Nautique</a></li>
+  </ul>
+  <button class="burger" aria-label="Ouvrir le menu" aria-expanded="false"
+    onclick="var n=document.querySelector('.nav-links');n.classList.toggle('open');this.setAttribute('aria-expanded',n.classList.contains('open'))">
+    <span></span><span></span><span></span>
+  </button>
+  <a href="/#contact" class="btn btn-primary">Demander une démo →</a>
+</nav>
+<main>
+  <header class="article-head">
+    <div class="container">
+      <span class="post-meta">26 décembre 2026 · Artisans et bâtiment · 6 min de lecture</span>
+      <h1>IA pour artisan : gérer les demandes de devis sans quitter le chantier</h1>
+      <p class="lede">Vous êtes sur une échelle, les mains dans le plâtre ou sous un évier, et le téléphone sonne. Vous rappellerez ce soir. Sauf que ce soir, il y a trois messages incomplets, deux numéros sans nom et un devis promis depuis la semaine dernière. Voici comment remettre de l'ordre dans tout ça.</p>
+    </div>
+  </header>
+
+  <article class="article-body">
+    <div class="container">
+
+      <p>Associer <strong>IA, artisan et devis</strong> peut sembler étrange : aucun logiciel ne posera un carrelage ni ne jugera l'état d'une charpente à votre place. Ce n'est pas le sujet. Ce qu'un assistant IA peut prendre en charge, c'est tout ce qui se passe avant et après votre visite : répondre à la première demande, poser les bonnes questions, caler un rendez-vous et relancer un devis resté sans réponse. Votre métier et vos prix restent entre vos mains.</p>
+
+      <h2>Pourquoi les demandes se perdent dans le bâtiment</h2>
+      <p>Dans un commerce, quelqu'un se trouve en général près du téléphone. Sur un chantier, non. Un plombier, un électricien, un peintre ou un maçon travaille chez ses clients, souvent dans le bruit, parfois sans réseau. Les demandes arrivent donc précisément quand il ne peut pas les traiter :</p>
+      <ul>
+        <li><strong>L'appel en pleine intervention</strong> : décrocher, c'est interrompre le travail et le client chez qui vous êtes. Ne pas décrocher, c'est laisser la personne appeler le nom suivant sur sa liste.</li>
+        <li><strong>Le message trop vague</strong> : « Bonjour, c'est combien pour une salle de bain ? » Il faut plusieurs allers-retours avant de savoir de quoi il s'agit.</li>
+        <li><strong>Le déplacement inutile</strong> : vous découvrez sur place que le projet est hors de votre zone, hors de votre métier ou prévu pour dans deux ans.</li>
+        <li><strong>Le devis oublié</strong> : envoyé un dimanche soir, jamais relancé, parce que le chantier suivant avait déjà commencé.</li>
+      </ul>
+      <p>Pour savoir ce que cela représente chez vous, notre <a href="/blog/clients-perdus-demandes-sans-reponse/">méthode de calcul des clients perdus</a> part de vos propres chiffres, sans moyenne sortie d'on ne sait où.</p>
+
+      <h2>IA, artisan et devis : ce que l'assistant fait, et ce qu'il ne fait pas</h2>
+      <p>ALEX n'est pas un simple chatbot qui récite trois réponses toutes faites. C'est un vrai assistant commercial et marketing, configuré avec vos informations : vos métiers, votre zone d'intervention, vos horaires, vos questions habituelles. Pour une entreprise du bâtiment, son rôle tient en quatre points :</p>
+      <ul>
+        <li><strong>Répondre tout de suite</strong>, 24h/24, sur votre site, WhatsApp, Facebook Messenger ou Instagram. Au téléphone, c'est le rôle d'ALEX Voix, présenté dans notre article sur le <a href="/blog/standard-telephonique-ia/">standard téléphonique IA</a>.</li>
+        <li><strong>Qualifier la demande</strong> en posant les questions que vous poseriez vous-même.</li>
+        <li><strong>Proposer un créneau</strong> de visite ou de rappel, selon les disponibilités de votre agenda.</li>
+        <li><strong>Relancer</strong> les devis restés sans réponse, au rythme défini avec vous.</li>
+      </ul>
+      <p>Il y a aussi ce qu'il ne doit pas faire. Il ne chiffre pas un chantier à votre place, ne pose pas de diagnostic technique à distance et ne promet pas une date de travaux que vous n'avez pas validée. Un prix annoncé trop vite, sans avoir vu les lieux, vous expose à un litige ou à un chantier à perte. L'assistant prépare le dossier ; vous établissez le devis.</p>
+
+      <h2>Les questions à poser avant de se déplacer</h2>
+      <p>La qualité d'un devis dépend beaucoup des informations récoltées au départ. Voici une trame que vous pouvez utiliser dès aujourd'hui, avec ou sans IA :</p>
+      <ul>
+        <li><strong>La nature des travaux</strong> : dépannage, rénovation, construction neuve ou entretien ?</li>
+        <li><strong>Le lieu</strong> : commune, maison ou appartement, étage, accès et stationnement.</li>
+        <li><strong>L'ampleur</strong> : surface approximative, nombre de pièces ou d'équipements concernés.</li>
+        <li><strong>Le délai</strong> : urgent, dans le mois, ou simple projet à l'étude ?</li>
+        <li><strong>La situation</strong> : propriétaire, locataire, syndic ou autre professionnel ?</li>
+        <li><strong>Les éléments disponibles</strong> : photos, plans, ancien devis, référence de l'appareil en panne.</li>
+      </ul>
+      <p>Inutile de tout demander d'un bloc : un interrogatoire de quinze questions fait fuir. Quatre ou cinq, posées une par une dans une conversation naturelle, suffisent en général à décider si la visite vaut le déplacement. C'est la même logique que pour <a href="/blog/ia-agence-immobiliere-qualification/">qualifier des acquéreurs</a> dans une <a href="/immo/">agence immobilière</a> : comprendre le projet avant de bloquer un créneau.</p>
+
+      <h2>À quoi ressemble une demande bien traitée</h2>
+      <p>Prenons une situation imaginée pour l'exemple. Un mardi à 14 h, une personne écrit sur WhatsApp à une entreprise de peinture : « Bonjour, je voudrais un devis pour repeindre mon appartement. » Le patron est sur un chantier.</p>
+      <p>L'assistant se présente comme assistant automatisé de l'entreprise, puis demande la commune, le nombre de pièces, l'état des murs et la période souhaitée. La commune est dans la zone d'intervention : il propose deux créneaux de visite et confirme celui qui convient. À la pause, le patron lit un récapitulatif clair au lieu d'un numéro inconnu. Il arrive au rendez-vous en sachant déjà de quoi on va parler.</p>
+      <p>Et si la demande sort de l'ordinaire ? L'assistant ne doit pas improviser. Il note le besoin, indique que l'entreprise reviendra vers la personne et vous transmet l'échange. WhatsApp se prête bien à ce fonctionnement ; nous expliquons pourquoi dans <a href="/blog/whatsapp-business-ia-clients/">WhatsApp Business et l'IA</a>.</p>
+
+      <h2>Urgences : fixer les règles avant de commencer</h2>
+      <p>Une fuite d'eau un samedi soir n'est pas une demande de devis. Si vous assurez des dépannages, décidez à l'avance ce que l'assistant doit faire : quelles situations vous sont signalées immédiatement, à quelles heures, et que répondre quand vous n'êtes pas disponible. Si vous n'en faites pas, il doit le dire clairement pour que la personne cherche ailleurs sans attendre.</p>
+      <p>En cas de danger, comme une odeur de gaz, un début d'incendie ou un risque électrique immédiat, une seule consigne : orienter vers les services d'urgence. Aucun assistant, humain ou IA, ne doit faire patienter quelqu'un dans cette situation.</p>
+
+      <h2>Relancer un devis sans passer pour un vendeur insistant</h2>
+      <p>Beaucoup d'artisans n'aiment pas relancer. Pourtant, un devis sans réponse n'est pas forcément un refus : le client compare, attend l'accord de son conjoint ou a simplement oublié. Un message court et utile suffit : « Bonjour, avez-vous pu regarder le devis pour la salle de bain ? Je reste disponible si un point mérite une explication. »</p>
+      <p>Fixez une règle simple, par exemple une relance après quelques jours, puis une dernière plus tard, et on s'arrête là. L'assistant applique la règle même en semaine chargée, et vous reprenez la main dès que le client répond pour négocier ou modifier le projet. Notre article sur la <a href="/blog/relance-automatique-prospects/">relance automatique des prospects</a> détaille le rythme et les formulations.</p>
+
+      <h2>Par où commencer quand on est seul ou en petite équipe</h2>
+      <p>N'automatisez pas tout d'un coup. Pendant une semaine, notez chaque demande reçue, l'heure, le canal et le délai avant votre réponse. Vous verrez vite où se situe le vrai problème : les appels manqués, les messages du soir ou les devis jamais relancés. Commencez par celui-là.</p>
+      <p>Préparez ensuite votre zone d'intervention, la liste des travaux que vous acceptez et de ceux que vous refusez, puis vos cinq questions de base. C'est l'essentiel de la matière première décrite dans les <a href="/blog/mise-en-place-assistant-ia-etapes/">étapes de mise en place d'un assistant IA</a>. Pour le budget, tout est expliqué dans <a href="/blog/combien-coute-agent-ia-commerce/">combien coûte un agent IA</a>.</p>
+      <p>Soyons honnêtes : si vous recevez deux demandes par mois et que vous rappelez toujours dans l'heure, vous n'en avez probablement pas besoin. L'intérêt apparaît quand les demandes s'accumulent pendant que vous travaillez. D'autres métiers qui ont les mains prises connaissent le même problème, des <a href="/beaute/">salons de coiffure</a> aux <a href="/restaurants/">restaurants</a> en plein service.</p>
+
+      <div class="cta-box">
+        <h3>Des demandes de devis qui attendent pendant que vous êtes en chantier ?</h3>
+        <p>Démo personnalisée de 20 minutes, sans engagement. On regarde ensemble comment vos demandes arrivent, les questions à poser et ce qu'ALEX pourrait prendre en charge. WhatsApp : +33 7 74 60 20 08.</p>
+        <a href="/#contact" class="btn btn-primary" onclick="trackEvent('click_demo','CTA','blog_artisan_devis',0)">🎯 Demander ma démo</a>
+        &nbsp;
+        <a href="https://wa.me/33774602008?text=Bonjour%20Maxime%2C%20je%20suis%20artisan%20et%20j%27aimerais%20mieux%20g%C3%A9rer%20mes%20demandes%20de%20devis" class="btn btn-outline" target="_blank" rel="noopener">💬 WhatsApp direct</a>
+      </div>
+
+      <p style="color:var(--muted2);font-size:0.85rem">Article rédigé par l'équipe ALEX — <a href="https://alexagent.io/">services IA pour entreprises et commerces</a>, basée à Roses (Costa Brava). La situation de l'entreprise de peinture est un exemple imaginé, pas un client réel. Retrouvez tous nos articles sur le <a href="/blog/">blog</a>. Dernière mise à jour : 26 décembre 2026.</p>
+
+    </div>
+  </article>
+</main>
+
+
+
+
+<!-- FOOTER -->
+<footer role="contentinfo">
+  <p style="font-weight:800;font-size:1.05rem;color:var(--white);margin-bottom:6px"><span class="brand-gradient">ALEX</span> — Votre Agent IA</p>
+  <p style="color:var(--muted);font-size:0.85rem;margin-bottom:16px">
+    Services IA pour entreprises &amp; commerces · Assistant commercial IA 24h/24 · RDV, relances &amp; automatisations
+  </p>
+  <nav aria-label="Liens du pied de page" style="display:flex;gap:18px;justify-content:center;flex-wrap:wrap;margin-bottom:20px">
+    <a href="/" style="color:var(--muted2);font-size:0.85rem;text-decoration:none">Accueil</a>
+    <a href="/blog/" style="color:var(--muted2);font-size:0.85rem;text-decoration:none">Blog</a>
+    <a href="/immo/" style="color:var(--muted2);font-size:0.85rem;text-decoration:none">Immobilier</a>
+    <a href="/nautique/" style="color:var(--muted2);font-size:0.85rem;text-decoration:none">Nautique</a>
+    <a href="/beaute/" style="color:var(--muted2);font-size:0.85rem;text-decoration:none">Beauté</a>
+    <a href="/sante/" style="color:var(--muted2);font-size:0.85rem;text-decoration:none">Santé</a>
+    <a href="/restaurants/" style="color:var(--muted2);font-size:0.85rem;text-decoration:none">Restaurants</a>
+    <a href="mailto:contact@alexagent.io" style="color:var(--accent);font-size:0.85rem;text-decoration:none">contact@alexagent.io</a>
+  </nav>
+  <p style="color:var(--muted);font-size:0.78rem">
+    © 2026 ALEX · <a href="mailto:contact@alexagent.io" style="color:var(--muted);text-decoration:none">Contact</a>
+  </p>
+</footer>
+
+<!-- Floating WhatsApp -->
+<a href="https://wa.me/33774602008?text=Bonjour%20Maxime%2C%20je%20suis%20int%C3%A9ress%C3%A9%20par%20ALEX%20pour%20mon%20commerce"
+   target="_blank" rel="noopener" aria-label="Discuter sur WhatsApp" class="wa-float"
+   onclick="trackEvent('click_whatsapp','CTA','blog_float',0)">
+  💬 WhatsApp
+</a>
+
+<!-- VOICEFLOW WIDGET -->
+<script type="text/javascript">
+(function(d, t) {
+  var v = d.createElement(t), s = d.getElementsByTagName(t)[0];
+  v.onload = function() {
+    var userLang = navigator.language || navigator.userLanguage || 'fr-FR';
+    var langCode = userLang.toLowerCase().startsWith('en') ? 'en'
+                 : userLang.toLowerCase().startsWith('es') ? 'es'
+                 : userLang.toLowerCase().startsWith('ca') ? 'es'
+                 : 'fr';
+
+    window.voiceflow.chat.load({
+      verify: { projectID: '6a50f720a304d092f7166812' },
+      url: 'https://general-runtime.voiceflow.com',
+      userID: (function(){
+        var sec = (location.pathname.split('/')[1] || 'accueil');
+        var k = 'alex-uid-' + sec;
+        var v = localStorage.getItem(k);
+        if (!v) { v = 'web-' + sec + '-' + Math.random().toString(36).slice(2,10); localStorage.setItem(k, v); }
+        return v;
+      })(),
+      versionID: 'main',
+      allowedOrigins: ['https://maximebricepaul-commits.github.io', 'https://alexagent.io', 'https://www.alexagent.io'],
+      stylesheet: 'https://alexagent.io/vf-custom.css',
+      assistant: {
+        color: '#29c1ff',
+        header: { title: 'Alex' },
+        banner: {
+          title: 'Alex',
+          description: langCode === 'en' ? 'Hi! I\'m Alex, your AI sales assistant. How can I help?'
+                      : langCode === 'es' ? '¡Hola! Soy Alex, tu asistente comercial IA. ¿Cómo puedo ayudarte?'
+                      : 'Bonjour ! Je suis Alex, votre assistant commercial IA. Comment puis-je vous aider ?'
+        },
+      },
+      launch: { event: { type: 'launch', payload: { language: langCode, pageUrl: window.location.href, referrer: document.referrer || 'direct' } } },
+    });
+
+    // --- Rebrand widget-next : le bundle ignore les clés stylesheet/launcher.
+    //     On injecte la charte (couleurs) dans le shadow root ET on réécrit le
+    //     libellé du lanceur en JS (le texte JS gagne toujours sur le CDN). ---
+    (function alexRebrand(){
+      var label = langCode === 'en' ? 'Talk to ALEX'
+                : langCode === 'es' ? 'Hablar con ALEX'
+                : 'Parler à ALEX';
+      function fix(sr){
+        if (!sr) return;
+        if (!sr.querySelector('link[data-alex]')) {
+          var l = document.createElement('link');
+          l.rel = 'stylesheet';
+          l.href = 'https://alexagent.io/vf-custom.css?v=2';
+          l.setAttribute('data-alex', '1');
+          sr.appendChild(l);
+        }
+        var lab = sr.querySelector('.vfrc-launcher__label,[class*=launcher__label]');
+        if (lab && lab.textContent !== label) lab.textContent = label;
+      }
+      var n = 0;
+      var iv = setInterval(function(){
+        n++;
+        var host = document.getElementById('voiceflow-chat');
+        var sr = host && host.shadowRoot;
+        if (sr) {
+          fix(sr);
+          if (!host.__alexMO) {
+            host.__alexMO = new MutationObserver(function(){ fix(host.shadowRoot); });
+            host.__alexMO.observe(sr, { childList: true, subtree: true });
+          }
+        }
+        if (n > 60) clearInterval(iv); // ~30s de sécurité
+      }, 500);
+    })();
+  };
+  v.src = "https://cdn.voiceflow.com/widget-next/bundle.mjs";
+  v.type = "text/javascript";
+  s.parentNode.insertBefore(v, s);
+})(document, 'script');
+</script>
+
+<script>
+document.querySelectorAll('.nav-links a').forEach(function(a){
+  a.addEventListener('click', function(){
+    var n = document.querySelector('.nav-links'); if (n) n.classList.remove('open');
+    var b = document.querySelector('.burger'); if (b) b.setAttribute('aria-expanded','false');
+  });
+});
+</script>
+
+</body>
+</html>
